@@ -1,0 +1,16 @@
+# Log files
+*.log
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# IDE / Editor folders
+.vscode/
+.idea/
